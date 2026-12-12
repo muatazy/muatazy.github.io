@@ -46,6 +46,9 @@ def exercise(tab, lang, width):
     robot.locator('#reset').click()
     robot.locator('#t0').press('ArrowRight')
     assert robot.locator('#v0').inner_text() == '361 mm'
+    assert robot.evaluate("""Array.from(document.querySelectorAll('svg text')).every(t =>
+        getComputedStyle(t).direction === 'ltr' && t.getBBox().x >= -320 &&
+        t.getBBox().x + t.getBBox().width <= 320)""")
     fits(robot)
     if width == 390:
         audit(tab)
@@ -69,6 +72,8 @@ def exercise(tab, lang, width):
     assert frame.locator('#stats b').first.inner_text() == '0.08 m'
     for mode in ['drive','pid']:
         frame.locator('#'+mode).click()
+        assert frame.evaluate("""Array.from(document.querySelectorAll('svg text'))
+            .every(t=>getComputedStyle(t).direction==='ltr')""")
         fits(frame)
         before = frame.locator('#stats').inner_text()
         frame.locator('#i0').press('ArrowRight')

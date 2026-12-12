@@ -9,7 +9,7 @@ import rover  # redraw the chassis
 root=Path(__file__).resolve().parents[1]
 src=root/'_src'
 base='https://muatazy.github.io/'
-repo='https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/'
+repo='https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/'
 pages=['index.html','zh.html','ar.html']
 langs=['en','zh-Hans','ar']
 def make(lang,pos):

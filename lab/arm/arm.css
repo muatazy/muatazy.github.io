@@ -21,3 +21,6 @@ button[aria-pressed=true]{background:var(--mint);border-color:transparent;color:
 #state.warn{color:#ffd391}
 :lang(ar){font-family:Tahoma,"Noto Sans Arabic",Arial,sans-serif;letter-spacing:normal}
 @media(max-width:750px){main{grid-template-columns:1fr;gap:18px}svg{max-width:455px;margin:auto}button{font-size:13px}}
+
+/* Keep mathematical labels in world-coordinate order in every locale. */
+svg text,#positive,#negative{direction:ltr;unicode-bidi:isolate}
