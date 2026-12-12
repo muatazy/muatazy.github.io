@@ -10,6 +10,7 @@ root=Path(__file__).resolve().parents[1]
 src=root/'_src'
 base='https://muatazy.github.io/'
 repo='https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/'
+guides='https://github.com/muatazy/hitsz-robotics-ai-labs/blob/44916f64e63f3840e2dcf6ef7e10c58031153566/docs/'
 pages=['index.html','zh.html','ar.html']
 langs=['en','zh-Hans','ar']
 def make(lang,pos):
@@ -28,7 +29,7 @@ def make(lang,pos):
         <div class="body"><small dir="ltr">{titles[i]}</small><h3>{s[key]}</h3><p>{s[key+'Text']}</p><p class="result">{s[key+'Result']}</p>
         <a href="{repo}{key}">{s["code"]} <span aria-hidden="true">↗</span><span class="sr"> {s[key]}</span></a></div></article>'''
     short=['en','zh','ar'][pos]
-    s['study']=repo+'docs/'+['ownership.md','zh.md','ar.md'][pos]
+    s['study']=guides+['ownership.md','zh.md','ar.md'][pos]
     s['tabs']=s['panels']=''
     for key,folder,source in [('arm','arm/','arm'),('vision','vision/','vision'),('motion','','drive')]:
         current=key=='arm'
