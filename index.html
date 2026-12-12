@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#091117">
 <title>Muataz Yahya · Robotics &amp; AI Engineering</title>
-<meta name="description" content="Muataz Yahya, second-year robotics and AI engineering student at HITSZ. Explore interactive drive and control experiments, project code and study notes.">
+<meta name="description" content="Muataz Yahya, robotics and AI student at HITSZ. Try a two-link arm, inspect simulated parts and compare control responses with reproducible code.">
 <meta property="og:title" content="Muataz Yahya · Robotics &amp; AI Engineering">
-<meta property="og:description" content="Muataz Yahya, second-year robotics and AI engineering student at HITSZ. Explore interactive drive and control experiments, project code and study notes.">
+<meta property="og:description" content="Muataz Yahya, robotics and AI student at HITSZ. Try a two-link arm, inspect simulated parts and compare control responses with reproducible code.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muatazy.github.io/">
 <link rel="canonical" href="https://muatazy.github.io/">
@@ -23,44 +23,57 @@
 <a class="sr skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="logo" href="#top" dir="ltr"><img src="assets/mark.svg" width="34" height="34" alt="">Muataz Yahya</a>
-<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#lab">Lab</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#lab">Lab</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <nav aria-label="en" class="langs" dir="ltr"><a lang="en" href="index.html" aria-current="page">EN</a><a lang="zh-Hans" href="zh.html">中文</a><a lang="ar" href="ar.html">عربي</a></nav>
 </div></header>
 <main id="main" class="wrap">
 <section class="hero">
 <div><div class="tag"><i></i>HITSZ &nbsp; / &nbsp; Second year</div>
 <h1>Muataz<br>Yahya<span>.</span></h1>
-<h2>Robotics &amp; AI Engineering</h2><p>I study robotics and AI at Harbin Institute of Technology, Shenzhen. I’m learning how a robot turns wheel speeds and sensor readings into a path.</p>
+<h2>Robotics &amp; AI Engineering</h2><p>I study robotics and AI at Harbin Institute of Technology, Shenzhen. I’m exploring how robots estimate position, inspect parts and reach a target.</p>
 <div class="actions"><a class="button" href="#lab">Open the lab <span aria-hidden="true">↓</span></a>
 <a class="button outline" download href="resume/Muataz-Yahya-en.pdf">Download CV <span aria-hidden="true">↓</span></a></div>
 </div>
 <figure><img width="640" height="540" fetchpriority="high" src="assets/rover.svg" alt="Axonometric drawing of a two-wheel robot with independent drive wheels, a sensor turret and a chassis."><figcaption><bdi>FIG 01</bdi> / Differential drive <span>Concept drawing</span></figcaption></figure>
 </section>
+<section id="lab">
+<div class="tag">01 &nbsp; / &nbsp; Interactive laboratory</div>
+<div class="intro"><h2>Explore the simulations</h2><p>AI-assisted simulations pending my review. No hardware or real camera data.</p></div>
+<div class="experiments" role="group" aria-label="Select experiment"><button type="button" data-select="arm" aria-pressed="true" aria-controls="panel-arm">Robot arm</button><button type="button" data-select="vision" aria-pressed="false" aria-controls="panel-vision">Visual inspection</button><button type="button" data-select="motion" aria-pressed="false" aria-controls="panel-motion">Drive &amp; PID</button></div>
+<div id="panel-arm" class="experiment">
+<iframe title="Robot arm" src="lab/arm/index.html?lang=en" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>The links are 320 and 220 mm long. Set the target to (320, 220) mm and look for a right angle. Test the boundary at 540 mm.</p>
+<div><a href="lab/arm/index.html?lang=en">Open in full view ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/arm">Source &amp; tests ↗</a></div></div>
+</div><div id="panel-vision" class="experiment" hidden>
+<iframe title="Visual inspection" src="lab/vision/index.html?lang=en" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>The task is to spot a solid blank. The model classified all 400 standard images correctly, then made 89 false alarms on 400 stress images. Replay a mistake to see where it sampled.</p>
+<div><a href="lab/vision/index.html?lang=en">Open in full view ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/vision">Source &amp; tests ↗</a></div></div>
+</div><div id="panel-motion" class="experiment" hidden>
+<iframe title="Drive &amp; PID" src="lab/index.html?lang=en" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>Match the wheel speeds for a straight path. In PID, set Ki to 0 and compare Kd values of 0 and 5 with Kp at 12.</p>
+<div><a href="lab/index.html?lang=en">Open in full view ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/drive">Source &amp; tests ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/pid">PID control lab ↗</a></div></div>
+</div>
+</section>
 <section id="projects">
-<div class="tag">01 &nbsp; / &nbsp; Software experiments</div>
-<div class="intro"><h2>Robotics projects</h2><p>AI-assisted prototypes awaiting my personal review. All data and motion are simulated. No hardware tests yet.</p></div>
+<div class="tag">02 &nbsp; / &nbsp; Software experiments</div>
+<div class="intro"><h2>Engineering foundations</h2><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/docs/ownership.md">Learning guide ↗</a></div>
 <div class="cards" id="project-grid"><article><div class="art" dir="ltr"><small>01</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M50 12v57h90 M85 54l46 -38 M85 54l32 38"/><circle cx="85" cy="54" r="3"/><path class="hi" d="M85 54l54 -16 M130 35l9 3 -6 7"/></svg></div>
         <div class="body"><small dir="ltr">C++17  /  CMake</small><h3>Robotics fundamentals</h3><p>Where is a point measured in the robot’s frame? Transform it into world coordinates, then test the inverse.</p><p class="result">13 CTest cases cover frame conversion, motion and bounded feedback, including pure rotation and near-equal wheel speeds.</p>
-        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/cpp">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> Robotics fundamentals</span></a></div></article><article><div class="art" dir="ltr"><small>02</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M10 84 C75 84 80 14 190 14 M10 54 C75 54 80 4 148 4"/><path class="hi" d="M10 69 C75 69 80 8 190 8"/><circle cx="86" cy="39" r="7"/></svg></div>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/cpp">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> Robotics fundamentals</span></a></div></article><article><div class="art" dir="ltr"><small>02</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M10 84 C75 84 80 14 190 14 M10 54 C75 54 80 4 148 4"/><path class="hi" d="M10 69 C75 69 80 8 190 8"/><circle cx="86" cy="39" r="7"/></svg></div>
         <div class="body"><small dir="ltr">JavaScript  /  2D</small><h3>Differential drive simulator</h3><p>Predict the turn from the difference in wheel speeds. Check the endpoint against a circular arc.</p><p class="result">Two implementations agreed to within 10⁻⁸ m across 101 simulated positions on a four-second turn.</p>
-        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/drive">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> Differential drive simulator</span></a></div></article><article><div class="art" dir="ltr"><small>03</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M8 33H196 M8 74H196"/><path class="hi" d="M8 74 C30 74 31 9 56 9 S83 47 105 41 S126 26 150 32 S170 33 195 33"/></svg></div>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/drive">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> Differential drive simulator</span></a></div></article><article><div class="art" dir="ltr"><small>03</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M8 33H196 M8 74H196"/><path class="hi" d="M8 74 C30 74 31 9 56 9 S83 47 105 41 S126 26 150 32 S170 33 195 33"/></svg></div>
         <div class="body"><small dir="ltr">JavaScript  /  PID</small><h3>PID control lab</h3><p>Adjust three gains on a simulated mass. Compare how quickly it tracks a target and how far it overshoots.</p><p class="result">With Kp = 12 and Ki = 0, raising Kd from 0 to 5 reduced simulated overshoot from 53.57% to 0.29%.</p>
-        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/pid">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> PID control lab</span></a></div></article><article><div class="art" dir="ltr"><small>04</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M5 54 l12 -33 8 38 9 -12 9 23 13 -29 11 16 8 -20 12 34 9 -26 10 21 10 -52 8 24 7 -31 11 23 10 -20 12 31 10 -25 14 12 8 -18"/><path class="hi" d="M6 46 Q28 40 40 51 T78 52 T104 51 T135 23 T169 25 L196 21"/></svg></div>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/pid">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> PID control lab</span></a></div></article><article><div class="art" dir="ltr"><small>04</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M5 54 l12 -33 8 38 9 -12 9 23 13 -29 11 16 8 -20 12 34 9 -26 10 21 10 -52 8 24 7 -31 11 23 10 -20 12 31 10 -25 14 12 8 -18"/><path class="hi" d="M6 46 Q28 40 40 51 T78 52 T104 51 T135 23 T169 25 L196 21"/></svg></div>
         <div class="body"><small dir="ltr">Python  /  Matplotlib</small><h3>Sensor data lab</h3><p>Filter a noisy distance signal. Compare the error before and after smoothing and measure the delay at a step.</p><p class="result">A five-sample mean reduced sine-wave RMSE from 0.0752 to 0.0432 m. A step input exposed 0.10 s of lag.</p>
-        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/sensors">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> Sensor data lab</span></a></div></article></div>
-</section>
-<section id="lab">
-<div class="tag">02 &nbsp; / &nbsp; Interactive laboratory</div>
-<div class="intro"><h2>Change the inputs</h2><a href="lab/index.html?lang=en">Open in full view ↗</a></div>
-<iframe title="Interactive laboratory" src="lab/index.html?lang=en" loading="lazy" height="510"></iframe>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/sensors">Source &amp; tests <span aria-hidden="true">↗</span><span class="sr"> Sensor data lab</span></a></div></article></div>
 </section>
 <section id="about">
 <div class="tag">03 &nbsp; / &nbsp; Education &amp; direction</div>
 <h2>About</h2>
 <div class="bio">
 <div><h3>Engineering education</h3><p>Second year · Robotics &amp; AI Engineering</p><a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen ↗</a></div>
-<div id="skills"><h3>Technical skills in progress</h3><p>C++ for geometry and tests. Python and Matplotlib for time series. The exercises above show what I’m studying, with the code open for inspection.</p></div>
-<div><h3>AI &amp; computer vision</h3><p>Planned study · Compare a simple color detector with a learned model under changing light. Start with a fixed test set and inspect the missed detections.</p></div>
+<div id="skills"><h3>Technical skills in progress</h3><p>I’m practicing C++ for geometry, Python for data analysis and model fitting, and JavaScript for visualizing motion and checking predictions.</p></div>
+<div><h3>Visual inspection</h3><p>An AI-assisted exercise in classifying simulated parts. The model misclassified 89 through-holes under harder conditions.</p><a href="#lab" data-select="vision">Open the lab ↗</a></div>
 <div><h3>Research interests</h3><p>How does sensor delay affect feedback control? I’m interested in embedded systems, motion planning and autonomous navigation.</p></div>
 <div><h3>Leadership &amp; international coordination</h3><p>I served as a class representative and student council president in secondary school. I’ve helped organize events, participated in the Yemeni student union in China and worked with Chinese individuals and companies.</p><strong>Arabic and English · Learning Chinese</strong></div>
 </div>

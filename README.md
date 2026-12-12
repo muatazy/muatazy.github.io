@@ -35,3 +35,9 @@ The lab is a static copy of the sibling learning repository's web demo. When its
 ## Scope
 
 The site contains no contact form or data collection. Technical enquiries use public GitHub issues. Review the study year, project status, languages and links each semester. No model training, hardware or independent student validation is implied.
+
+## Interactive studies
+
+The portfolio opens the planar arm first. Visual inspection replays a real classification error from the synthetic stress set. Drive and PID share the original workbench. Each panel keeps its state when switching studies and links to its own code or a full-size local view. English, Chinese and Arabic have separate entries.
+
+The offline browser suite exercises the panel switches, arm reach states, image controls, recorded misclassification, benchmark table, motion controls and PDF downloads. To check selected WCAG A/AA rules at 390 px as well, set AXE_JS to a local axe-core distribution before running tests/browser.py. This optional check requires no CDN.

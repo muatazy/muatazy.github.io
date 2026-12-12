@@ -9,7 +9,7 @@ import rover  # redraw the chassis
 root=Path(__file__).resolve().parents[1]
 src=root/'_src'
 base='https://muatazy.github.io/'
-repo='https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/'
+repo='https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/'
 pages=['index.html','zh.html','ar.html']
 langs=['en','zh-Hans','ar']
 def make(lang,pos):
@@ -27,8 +27,22 @@ def make(lang,pos):
         cards+=f'''<article><div class="art" dir="ltr"><small>0{i+1}</small><svg viewBox="0 0 200 96" aria-hidden="true">{plots[i]}</svg></div>
         <div class="body"><small dir="ltr">{titles[i]}</small><h3>{s[key]}</h3><p>{s[key+'Text']}</p><p class="result">{s[key+'Result']}</p>
         <a href="{repo}{key}">{s["code"]} <span aria-hidden="true">↗</span><span class="sr"> {s[key]}</span></a></div></article>'''
+    short=['en','zh','ar'][pos]
+    s['study']=repo+'docs/'+['ownership.md','zh.md','ar.md'][pos]
+    s['tabs']=s['panels']=''
+    for key,folder,source in [('arm','arm/','arm'),('vision','vision/','vision'),('motion','','drive')]:
+        current=key=='arm'
+        url=f'lab/{folder}index.html?lang={short}'
+        s['tabs']+=f'<button type="button" data-select="{key}" aria-pressed="{str(current).lower()}" aria-controls="panel-{key}">{s[key]}</button>'
+        more=f'<a href="{repo}pid">{s["pid"]} ↗</a>' if key=='motion' else ''
+        hidden='' if current else ' hidden'
+        s['panels']+=f'''<div id="panel-{key}" class="experiment"{hidden}>
+<iframe title="{s[key]}" src="{url}" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>{s[key+'Summary']}</p>
+<div><a href="{url}">{s['direct']} ↗</a><a href="{repo}{source}">{s['code']} ↗</a>{more}</div></div>
+</div>'''
     s.update(lang=lang,dir='rtl' if pos==2 else 'ltr',url=base+('' if not pos else pages[pos]),
-        short=['en','zh','ar'][pos],cards=cards,site=base,
+        short=short,cards=cards,site=base,
         name=s['name'].replace('|','<br>'),
         switch=''.join(f'<a lang="{l}" href="{p}"'+(' aria-current="page"' if i==pos else '')+f'>{n}</a>' for i,(l,p,n) in enumerate(zip(langs,pages,['EN','中文','عربي']))))
     (root/pages[pos]).write_text(Template((src/'template.html').read_text()).substitute(s))

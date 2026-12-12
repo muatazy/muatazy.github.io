@@ -30,7 +30,7 @@ class Check(HTMLParser):
                 self.urls.append(attr[key])
 
 
-for page, language in [('index.html','en'), ('zh.html','zh-Hans'), ('ar.html','ar'), ('lab/index.html','en')]:
+for page, language in [('index.html','en'), ('zh.html','zh-Hans'), ('ar.html','ar'), ('lab/index.html','en'), ('lab/arm/index.html','en'), ('lab/vision/index.html','en')]:
     doc = ROOT / page
     parser = Check()
     parser.feed(doc.read_text())

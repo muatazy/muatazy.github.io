@@ -1,6 +1,6 @@
 name	Muataz|Yahya	Muataz|Yahya	معتز|يحيى
 role	Robotics & AI Engineering	机器人与人工智能工程	هندسة الروبوتات والذكاء الاصطناعي
-desc	Muataz Yahya, second-year robotics and AI engineering student at HITSZ. Explore interactive drive and control experiments, project code and study notes.	Muataz Yahya，哈尔滨工业大学（深圳）机器人工程与人工智能方向大二学生。体验差速驱动与控制实验，查看代码与学习笔记。	معتز يحيى، طالب هندسة الروبوتات والذكاء الاصطناعي في السنة الثانية بمعهد هاربين للتكنولوجيا في شنتشن. جرّب محاكاة الحركة والتحكم واستكشف الكود.
+desc	Muataz Yahya, robotics and AI student at HITSZ. Try a two-link arm, inspect simulated parts and compare control responses with reproducible code.	哈尔滨工业大学（深圳）机器人与人工智能方向学生 Muataz Yahya 的作品集。体验二连杆机械臂、模拟零件检测和控制实验，查看可复现的代码。	معتز يحيى، طالب هندسة الروبوتات والذكاء الاصطناعي في شنتشن. جرّب الذراع والفحص البصري والتحكم مع كود قابل للتشغيل.
 skip	Skip to content	跳至正文	انتقل للمحتوى
 nav	Main navigation	主导航	التنقل الرئيسي
 work	Projects	项目	المشاريع
@@ -10,15 +10,15 @@ contact	Contact	联系	تواصل
 lang	Language	语言	اللغة
 uni	Harbin Institute of Technology, Shenzhen	哈尔滨工业大学（深圳）	معهد هاربين للتكنولوجيا، شنتشن
 year	Second year	大二	السنة الثانية
-intro	I study robotics and AI at Harbin Institute of Technology, Shenzhen. I’m learning how a robot turns wheel speeds and sensor readings into a path.	我在哈尔滨工业大学（深圳）学习机器人与人工智能工程。我正在探索如何利用车轮速度和传感器读数来推算机器人的运动轨迹。	أدرس هندسة الروبوتات والذكاء الاصطناعي في معهد هاربين للتكنولوجيا بشنتشن. أتعلّم كيف نحسب مسار الروبوت من سرعات عجلاته وقراءات حسّاساته.
+intro	I study robotics and AI at Harbin Institute of Technology, Shenzhen. I’m exploring how robots estimate position, inspect parts and reach a target.	我在哈尔滨工业大学（深圳）学习机器人与人工智能工程。我正在探索机器人如何估计位置、检测零件并到达目标。	أدرس هندسة الروبوتات والذكاء الاصطناعي في معهد هاربين للتكنولوجيا بشنتشن. أستكشف كيف يقدّر الروبوت موقعه ويفحص القطع ويصل إلى هدفه.
 try	Open the lab	进入实验室	جرّب المختبر
 resume	Download CV	下载简历	تحميل السيرة
 fig	Differential drive	差速驱动	قيادة تفاضلية
 concept	Concept drawing	概念图	رسم تصوّري
 alt	Axonometric drawing of a two-wheel robot with independent drive wheels, a sensor turret and a chassis.	双轮机器人轴测图，包含独立驱动轮、传感器转台和底盘。	رسم هندسي لروبوت بعجلتين مستقلتين ومنصة حسّاسات وهيكل.
 scope	Software experiments	软件实验	تجارب برمجية
-selected	Robotics projects	机器人项目	مشاريع الروبوتات
-note	AI-assisted prototypes awaiting my personal review. All data and motion are simulated. No hardware tests yet.	这些原型由 AI 辅助开发，待我本人复核。数据与运动均为模拟，尚未进行硬件测试。	نماذج أُعدّت بمساعدة الذكاء الاصطناعي وتنتظر مراجعتي الشخصية. كل البيانات والحركات محاكاة، ولم تُجرَ اختبارات على عتاد حقيقي.
+selected	Engineering foundations	工程基础	أساسيات هندسية
+note	AI-assisted simulations pending my review. No hardware or real camera data.	由 AI 辅助开发的仿真，待本人复核。未使用真实硬件或相机数据。	محاكاة بمساعدة الذكاء الاصطناعي تنتظر مراجعتي. لم تُستخدم أجهزة حقيقية أو صور كاميرا.
 code	Source & tests	源码与测试	الكود والاختبارات
 cpp	Robotics fundamentals	机器人基础	أساسيات الروبوتات
 cppText	Where is a point measured in the robot’s frame? Transform it into world coordinates, then test the inverse.	如何定位机器人坐标系中的点？将它转换到世界坐标系，再验证逆变换。	أين تقع نقطة رصدها الروبوت؟ حوّلها من إحداثيات الروبوت إلى إحداثيات العالم ثم اختبر التحويل العكسي.
@@ -28,15 +28,15 @@ pid	PID control lab	PID 控制实验	مختبر التحكم التناسبي و
 pidText	Adjust three gains on a simulated mass. Compare how quickly it tracks a target and how far it overshoots.	调节三个增益，观察模拟物体跟踪目标的速度与超调量。	غيّر معاملات التحكم الثلاثة لكتلة افتراضية، وقارن سرعة تتبّع الهدف بمقدار تجاوزه.
 sensors	Sensor data lab	传感器数据实验	مختبر بيانات الحسّاسات
 sensorsText	Filter a noisy distance signal. Compare the error before and after smoothing and measure the delay at a step.	对带噪声的距离信号滤波，比较平滑前后的误差并测量阶跃处的延迟。	نعّم إشارة مسافة مشوّشة وقارن الخطأ قبل التنعيم وبعده، وقس التأخر عند تغيّر المسافة فجأة.
-bench	Interactive laboratory	交互实验室	المختبر التفاعلي
-model	Change the inputs	调整输入	غيّر المدخلات
+bench	Interactive laboratory	交互实验室	مختبر تفاعلي
+model	Explore the simulations	交互仿真实验	جرّب المحاكاة
 direct	Open in full view	全屏页面	افتح بصفحة مستقلة
 focus	Education & direction	教育与方向	الدراسة والتوجه
 education	Engineering education	工程教育	الدراسة الهندسية
 skills	Technical skills in progress	正在学习的技能	مهارات أتعلّمها
-skillText	C++ for geometry and tests. Python and Matplotlib for time series. The exercises above show what I’m studying, with the code open for inspection.	我在用 C++ 练习几何计算与测试，用 Python 和 Matplotlib 学习时间序列分析。上方练习附有可供查看的源码。	أتدرّب على الحسابات الهندسية واختبارها بلغة سي بلس بلس، وتحليل السلاسل الزمنية ورسمها ببايثون. تعرض التمارين أعلاه ما أدرسه مع الكود.
-vision	AI & computer vision	人工智能与计算机视觉	الذكاء الاصطناعي والرؤية الحاسوبية
-visionText	Planned study · Compare a simple color detector with a learned model under changing light. Start with a fixed test set and inspect the missed detections.	学习计划 · 在光照变化下比较颜色检测与学习模型。先固定测试集，再检查漏检样本。	تجربة مخطط لها لمقارنة كاشف ألوان بسيط بنموذج يتعلّم من البيانات تحت إضاءة متغيّرة. أبدأ بتثبيت مجموعة الاختبار وتحليل الحالات التي يفوتها الكاشف.
+skillText	I’m practicing C++ for geometry, Python for data analysis and model fitting, and JavaScript for visualizing motion and checking predictions.	我正在练习用 C++ 实现几何计算、用 Python 分析数据和拟合模型、用 JavaScript 展示运动并验证预测。	أتدرّب على الحسابات الهندسية بلغة سي بلس بلس، وتحليل البيانات وتدريب النماذج ببايثون، وعرض الحركة وفحص التوقعات بجافاسكربت.
+vision	Visual inspection	视觉检测	الفحص البصري
+visionText	An AI-assisted exercise in classifying simulated parts. The model misclassified 89 through-holes under harder conditions.	AI 辅助练习利用模拟零件图像进行分类。在更复杂的条件下，模型误判了 89 个有通孔的零件。	تجربة بمساعدة الذكاء الاصطناعي لتصنيف صور قطع افتراضية. أخطأ النموذج في ٨٩ قطعة مثقوبة في الظروف الأصعب.
 research	Research interests	研究兴趣	اهتمامات بحثية
 researchText	How does sensor delay affect feedback control? I’m interested in embedded systems, motion planning and autonomous navigation.	传感器延迟如何影响反馈控制？我对嵌入式系统、运动规划及自主导航感兴趣。	كيف يؤثر تأخر الحسّاس على التحكم بالتغذية الراجعة؟ أهتم بالأنظمة المضمّنة وتخطيط الحركة والملاحة الذاتية.
 lead	Leadership & international coordination	学生工作与国际协作	القيادة والتنسيق الدولي
@@ -51,3 +51,12 @@ cppResult	13 CTest cases cover frame conversion, motion and bounded feedback, in
 driveResult	Two implementations agreed to within 10⁻⁸ m across 101 simulated positions on a four-second turn.	四秒转弯轨迹中，两个实现对 101 个模拟位置的计算偏差均低于 10⁻⁸ 米。	كان الفرق بين حسابات نسختين للمسار أقل من واحد على مئة مليون متر عبر ١٠١ موضعًا محاكى خلال أربع ثوانٍ.
 pidResult	With Kp = 12 and Ki = 0, raising Kd from 0 to 5 reduced simulated overshoot from 53.57% to 0.29%.	当比例增益为 12、积分增益为 0 时，微分增益从 0 增至 5，模拟超调量从 53.57% 降至 0.29%。	عند تثبيت التناسبي على ١٢ والتكاملي على صفر، خفّض رفع التفاضلي من صفر إلى ٥ التجاوز في المحاكاة من ٥٣٫٥٧٪ إلى ٠٫٢٩٪.
 sensorsResult	A five-sample mean reduced sine-wave RMSE from 0.0752 to 0.0432 m. A step input exposed 0.10 s of lag.	五点平均将正弦信号的均方根误差从 0.0752 米降至 0.0432 米，阶跃响应延迟 0.10 秒。	خفّض متوسط خمس قراءات جذر متوسط مربع الخطأ في الموجة الجيبية من ٠٫٠٧٥٢ إلى ٠٫٠٤٣٢ متر، وأخّر استجابة القفزة عُشر ثانية.
+visionSummary	The task is to spot a solid blank. The model classified all 400 standard images correctly, then made 89 false alarms on 400 stress images. Replay a mistake to see where it sampled.	任务是识别实心件。模型正确分类了全部 400 张常规图像，但在 400 张压力测试图像中产生了 89 次误报。点击“重现误判”查看采样位置。	المطلوب اكتشاف القطع المصمتة. أصاب النموذج في ٤٠٠ صورة عادية، وأعطى ٨٩ إنذارًا خاطئًا من ٤٠٠ صورة صعبة. جرّب حالة خطأ لتشاهد مكان القياس.
+arm	Robot arm	机械臂	ذراع روبوتية
+armSummary	The links are 320 and 220 mm long. Set the target to (320, 220) mm and look for a right angle. Test the boundary at 540 mm.	连杆长 320 和 220 毫米。将目标设为 (320, 220) 毫米，观察直角解，再测试 540 毫米处的边界。	طولا الرابطتين ٣٢٠ و٢٢٠ مم. اضبط الهدف على ٣٢٠ مم أفقيًا و٢٢٠ مم رأسيًا لتشاهد حلّ الزاوية القائمة، ثم جرّب أقصى امتداد عند ٥٤٠ مم.
+motion	Drive & PID	差速与控制	الحركة والتحكم
+motionSummary	Match the wheel speeds for a straight path. In PID, set Ki to 0 and compare Kd values of 0 and 5 with Kp at 12.	让两轮同速以直行。在 PID 中将比例增益设为 12、积分增益设为 0，比较微分增益为 0 和 5 时的响应。	وحّد سرعتي العجلتين للحركة المستقيمة. في تجربة التحكم ثبّت المعامل التناسبي على ١٢ والتكاملي على صفر، وقارن التفاضلي عند صفر ثم ٥.
+armResult	Two inverse solutions tested across 3,721 targets, including unreachable points and singular configurations.	对 3,721 个目标点测试两种逆解，覆盖不可达目标和奇异位形。	اختبار فرعي الحل العكسي على ٣٧٢١ هدفًا، بما فيها النقاط غير المتاحة والأوضاع الحرجة.
+visionResult	Logistic regression on synthetic crops scored 400/400 in standard conditions and 311/400 in a stress test.	逻辑回归在合成图像上正确分类了 400/400 张常规图像和 311/400 张压力测试图像。	صنّف الانحدار اللوجستي ٤٠٠ من ٤٠٠ صورة اصطناعية عادية و٣١١ من ٤٠٠ صورة صعبة بصورة صحيحة.
+switchLab	Select experiment	选择实验	اختر التجربة
+learn	Learning guide	学习指南	دليل التعلّم
