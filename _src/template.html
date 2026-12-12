@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="$lang" dir="$dir">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091117">
+<title>Muataz Yahya · $role</title>
+<meta name="description" content="$desc">
+<meta property="og:title" content="Muataz Yahya · $role">
+<meta property="og:description" content="$desc">
+<meta property="og:type" content="website">
+<meta property="og:url" content="$url">
+<link rel="canonical" href="$url">
+<link rel="alternate" hreflang="en" href="$site">
+<link rel="alternate" hreflang="zh-Hans" href="${site}zh.html">
+<link rel="alternate" hreflang="ar" href="${site}ar.html">
+<link rel="alternate" hreflang="x-default" href="$site">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/embed.js"></script>
+</head>
+<body id="top">
+<a class="sr skip" href="#main">$skip</a>
+<header><div class="wrap bar">
+<a class="logo" href="#top" dir="ltr"><img src="assets/mark.svg" width="34" height="34" alt="">Muataz Yahya</a>
+<nav aria-label="$nav"><a href="#projects">$work</a><a href="#lab">$lab</a><a href="#about">$about</a><a href="#contact">$contact</a></nav>
+<nav aria-label="$lang" class="langs" dir="ltr">$switch</nav>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero">
+<div><div class="tag"><i></i>HITSZ &nbsp; / &nbsp; $year</div>
+<h1>$name<span>.</span></h1>
+<h2>$role</h2><p>$intro</p>
+<div class="actions"><a class="button" href="#lab">$try <span aria-hidden="true">↓</span></a>
+<a class="button outline" download href="resume/Muataz-Yahya-$short.pdf">$resume <span aria-hidden="true">↓</span></a></div>
+</div>
+<figure><img width="640" height="540" fetchpriority="high" src="assets/rover.svg" alt="$alt"><figcaption><bdi>FIG 01</bdi> / $fig <span>$concept</span></figcaption></figure>
+</section>
+<section id="projects">
+<div class="tag">01 &nbsp; / &nbsp; $scope</div>
+<div class="intro"><h2>$selected</h2><p>$note</p></div>
+<div class="cards" id="project-grid">$cards</div>
+</section>
+<section id="lab">
+<div class="tag">02 &nbsp; / &nbsp; $bench</div>
+<div class="intro"><h2>$model</h2><a href="lab/index.html?lang=$short">$direct ↗</a></div>
+<iframe title="$bench" src="lab/index.html?lang=$short" loading="lazy" height="510"></iframe>
+</section>
+<section id="about">
+<div class="tag">03 &nbsp; / &nbsp; $focus</div>
+<h2>$about</h2>
+<div class="bio">
+<div><h3>$education</h3><p>$year · $role</p><a href="https://en.hitsz.edu.cn/">$uni ↗</a></div>
+<div id="skills"><h3>$skills</h3><p>$skillText</p></div>
+<div><h3>$vision</h3><p>$visionText</p></div>
+<div><h3>$research</h3><p>$researchText</p></div>
+<div><h3>$lead</h3><p>$leadText</p><strong>$languages</strong></div>
+</div>
+</section>
+<section id="contact">
+<div class="tag">04 &nbsp; / &nbsp; $contact</div>
+<h2>$hello</h2><p>$jobs</p>
+<div class="actions"><a class="button" href="https://github.com/muatazy">GitHub ↗</a><a class="button outline" href="https://github.com/muatazy/muatazy.github.io/issues">$feedback ↗</a></div>
+<p class="fine">$privacy</p>
+</section>
+</main>
+<footer class="wrap"><bdi>© 2026 Muataz Yahya</bdi><a href="https://github.com/muatazy/muatazy.github.io">$code ↗</a><a href="#top">$back ↑</a></footer>
+</body>
+</html>

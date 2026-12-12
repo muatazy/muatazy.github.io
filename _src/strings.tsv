@@ -1,0 +1,53 @@
+name	Muataz|Yahya	Muataz|Yahya	معتز|يحيى
+role	Robotics & AI Engineering	机器人与人工智能工程	هندسة الروبوتات والذكاء الاصطناعي
+desc	Muataz Yahya, second-year robotics and AI engineering student at HITSZ. Explore interactive drive and control experiments, project code and study notes.	Muataz Yahya，哈尔滨工业大学（深圳）机器人工程与人工智能方向大二学生。体验差速驱动与控制实验，查看代码与学习笔记。	معتز يحيى، طالب هندسة الروبوتات والذكاء الاصطناعي في السنة الثانية بمعهد هاربين للتكنولوجيا في شنتشن. جرّب محاكاة الحركة والتحكم واستكشف الكود.
+skip	Skip to content	跳至正文	انتقل للمحتوى
+nav	Main navigation	主导航	التنقل الرئيسي
+work	Projects	项目	المشاريع
+lab	Lab	实验室	المختبر
+about	About	关于我	نبذة عني
+contact	Contact	联系	تواصل
+lang	Language	语言	اللغة
+uni	Harbin Institute of Technology, Shenzhen	哈尔滨工业大学（深圳）	معهد هاربين للتكنولوجيا، شنتشن
+year	Second year	大二	السنة الثانية
+intro	I study robotics and AI at Harbin Institute of Technology, Shenzhen. I’m learning how a robot turns wheel speeds and sensor readings into a path.	我在哈尔滨工业大学（深圳）学习机器人与人工智能工程。我正在探索如何利用车轮速度和传感器读数来推算机器人的运动轨迹。	أدرس هندسة الروبوتات والذكاء الاصطناعي في معهد هاربين للتكنولوجيا بشنتشن. أتعلّم كيف نحسب مسار الروبوت من سرعات عجلاته وقراءات حسّاساته.
+try	Open the lab	进入实验室	جرّب المختبر
+resume	Download CV	下载简历	تحميل السيرة
+fig	Differential drive	差速驱动	قيادة تفاضلية
+concept	Concept drawing	概念图	رسم تصوّري
+alt	Axonometric drawing of a two-wheel robot with independent drive wheels, a sensor turret and a chassis.	双轮机器人轴测图，包含独立驱动轮、传感器转台和底盘。	رسم هندسي لروبوت بعجلتين مستقلتين ومنصة حسّاسات وهيكل.
+scope	Software experiments	软件实验	تجارب برمجية
+selected	Robotics projects	机器人项目	مشاريع الروبوتات
+note	AI-assisted prototypes awaiting my personal review. All data and motion are simulated. No hardware tests yet.	这些原型由 AI 辅助开发，待我本人复核。数据与运动均为模拟，尚未进行硬件测试。	نماذج أُعدّت بمساعدة الذكاء الاصطناعي وتنتظر مراجعتي الشخصية. كل البيانات والحركات محاكاة، ولم تُجرَ اختبارات على عتاد حقيقي.
+code	Source & tests	源码与测试	الكود والاختبارات
+cpp	Robotics fundamentals	机器人基础	أساسيات الروبوتات
+cppText	Where is a point measured in the robot’s frame? Transform it into world coordinates, then test the inverse.	如何定位机器人坐标系中的点？将它转换到世界坐标系，再验证逆变换。	أين تقع نقطة رصدها الروبوت؟ حوّلها من إحداثيات الروبوت إلى إحداثيات العالم ثم اختبر التحويل العكسي.
+drive	Differential drive simulator	差速驱动模拟器	محاكي القيادة التفاضلية
+driveText	Predict the turn from the difference in wheel speeds. Check the endpoint against a circular arc.	用两轮速度差预测转向，再用圆弧解析解核对终点。	توقّع اتجاه الدوران من فرق السرعتين، ثم قارن نقطة الوصول بنهاية القوس المحسوب.
+pid	PID control lab	PID 控制实验	مختبر التحكم التناسبي والتكاملي والتفاضلي
+pidText	Adjust three gains on a simulated mass. Compare how quickly it tracks a target and how far it overshoots.	调节三个增益，观察模拟物体跟踪目标的速度与超调量。	غيّر معاملات التحكم الثلاثة لكتلة افتراضية، وقارن سرعة تتبّع الهدف بمقدار تجاوزه.
+sensors	Sensor data lab	传感器数据实验	مختبر بيانات الحسّاسات
+sensorsText	Filter a noisy distance signal. Compare the error before and after smoothing and measure the delay at a step.	对带噪声的距离信号滤波，比较平滑前后的误差并测量阶跃处的延迟。	نعّم إشارة مسافة مشوّشة وقارن الخطأ قبل التنعيم وبعده، وقس التأخر عند تغيّر المسافة فجأة.
+bench	Interactive laboratory	交互实验室	المختبر التفاعلي
+model	Change the inputs	调整输入	غيّر المدخلات
+direct	Open in full view	全屏页面	افتح بصفحة مستقلة
+focus	Education & direction	教育与方向	الدراسة والتوجه
+education	Engineering education	工程教育	الدراسة الهندسية
+skills	Technical skills in progress	正在学习的技能	مهارات أتعلّمها
+skillText	C++ for geometry and tests. Python and Matplotlib for time series. The exercises above show what I’m studying, with the code open for inspection.	我在用 C++ 练习几何计算与测试，用 Python 和 Matplotlib 学习时间序列分析。上方练习附有可供查看的源码。	أتدرّب على الحسابات الهندسية واختبارها بلغة سي بلس بلس، وتحليل السلاسل الزمنية ورسمها ببايثون. تعرض التمارين أعلاه ما أدرسه مع الكود.
+vision	AI & computer vision	人工智能与计算机视觉	الذكاء الاصطناعي والرؤية الحاسوبية
+visionText	Planned study · Compare a simple color detector with a learned model under changing light. Start with a fixed test set and inspect the missed detections.	学习计划 · 在光照变化下比较颜色检测与学习模型。先固定测试集，再检查漏检样本。	تجربة مخطط لها لمقارنة كاشف ألوان بسيط بنموذج يتعلّم من البيانات تحت إضاءة متغيّرة. أبدأ بتثبيت مجموعة الاختبار وتحليل الحالات التي يفوتها الكاشف.
+research	Research interests	研究兴趣	اهتمامات بحثية
+researchText	How does sensor delay affect feedback control? I’m interested in embedded systems, motion planning and autonomous navigation.	传感器延迟如何影响反馈控制？我对嵌入式系统、运动规划及自主导航感兴趣。	كيف يؤثر تأخر الحسّاس على التحكم بالتغذية الراجعة؟ أهتم بالأنظمة المضمّنة وتخطيط الحركة والملاحة الذاتية.
+lead	Leadership & international coordination	学生工作与国际协作	القيادة والتنسيق الدولي
+leadText	I served as a class representative and student council president in secondary school. I’ve helped organize events, participated in the Yemeni student union in China and worked with Chinese individuals and companies.	我在中学担任过班长和学生会主席，参与过活动组织和在华也门学生组织的工作，并与中国个人和企业有合作经历。	كنت رئيسًا للفصل ورئيسًا للمجلس الطلابي في الثانوية. شاركت في تنظيم فعاليات وفي اتحاد طلاب اليمن في الصين، وعملت مع أفراد وشركات صينية.
+languages	Arabic and English · Learning Chinese	阿拉伯语、英语 · 正在学习中文	العربية والإنجليزية · أتعلّم الصينية
+hello	Let’s talk robotics.	一起聊聊机器人。	خلّينا نتكلم عن الروبوتات.
+jobs	I’m looking for internships in robotics, AI and embedded engineering, research assistant opportunities and international collaborations.	我希望寻找机器人、人工智能与嵌入式工程实习、科研助理岗位和国际合作机会。	أبحث عن فرص تدريب في الروبوتات والذكاء الاصطناعي والأنظمة المضمّنة، وعن فرص للمساعدة البحثية والتعاون الدولي.
+feedback	Public technical questions	公开技术交流	نقاش تقني عام
+privacy	GitHub issues are public. Please keep personal details out of them.	GitHub 议题公开可见，请勿填写个人隐私信息。	النقاشات على غيت هب عامة، فتجنّب إرسال البيانات الشخصية فيها.
+back	Back to top	返回顶部	العودة للأعلى
+cppResult	13 CTest cases cover frame conversion, motion and bounded feedback, including pure rotation and near-equal wheel speeds.	13 项 CTest 测试覆盖坐标变换、运动与限幅控制，包括原地旋转和近等速行驶。	تغطّي ١٣ حالة اختبار تحويل الإحداثيات والحركة وحدود التحكم، منها الدوران في المكان وتقارب السرعتين.
+driveResult	Two implementations agreed to within 10⁻⁸ m across 101 simulated positions on a four-second turn.	四秒转弯轨迹中，两个实现对 101 个模拟位置的计算偏差均低于 10⁻⁸ 米。	كان الفرق بين حسابات نسختين للمسار أقل من واحد على مئة مليون متر عبر ١٠١ موضعًا محاكى خلال أربع ثوانٍ.
+pidResult	With Kp = 12 and Ki = 0, raising Kd from 0 to 5 reduced simulated overshoot from 53.57% to 0.29%.	当比例增益为 12、积分增益为 0 时，微分增益从 0 增至 5，模拟超调量从 53.57% 降至 0.29%。	عند تثبيت التناسبي على ١٢ والتكاملي على صفر، خفّض رفع التفاضلي من صفر إلى ٥ التجاوز في المحاكاة من ٥٣٫٥٧٪ إلى ٠٫٢٩٪.
+sensorsResult	A five-sample mean reduced sine-wave RMSE from 0.0752 to 0.0432 m. A step input exposed 0.10 s of lag.	五点平均将正弦信号的均方根误差从 0.0752 米降至 0.0432 米，阶跃响应延迟 0.10 秒。	خفّض متوسط خمس قراءات جذر متوسط مربع الخطأ في الموجة الجيبية من ٠٫٠٧٥٢ إلى ٠٫٠٤٣٢ متر، وأخّر استجابة القفزة عُشر ثانية.
