@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muataz Yahya · Motion & control</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="models.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<main>
+<header><div><button id="drive" aria-pressed="true">Drive</button><button id="pid" aria-pressed="false">PID</button></div><small id="badge">SIMULATION</small></header>
+<div class="grid">
+<section>
+<h1></h1><p id="hint"></p>
+<div id="controls"></div>
+<div class="buttons"><button id="play">Replay</button><button id="reset">Reset</button></div>
+</section>
+<div class="plot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 276" role="img" aria-label="Plot" dir="ltr"></svg>
+<div id="stats" role="status"></div>
+</div></div>
+<noscript>Enable JavaScript for the simulation.</noscript>
+</main>
+</body></html>
