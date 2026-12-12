@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muataz Yahya · Planar arm</title>
+<link rel="stylesheet" href="arm.css">
+<script defer src="kinematics.js"></script>
+<script defer src="view.js"></script>
+</head>
+<body>
+<main>
+<div class="visual">
+<svg id="plane" viewBox="-320 -250 640 500" role="img" aria-label="Arm workspace" dir="ltr">
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" stroke="#243747" stroke-width="1.5" fill="none"/>
+  </pattern>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#b6cad1"/><stop offset=".1" stop-color="#6f8793"/>
+    <stop offset=".48" stop-color="#475e70"/><stop offset="1" stop-color="#293846"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#c3fff3"/><stop offset=".3" stop-color="#78efcf"/>
+    <stop offset=".76" stop-color="#33b69c"/><stop offset="1" stop-color="#117866"/>
+  </linearGradient>
+  <g id="pivot">
+    <circle r="23" fill="url(#metal)" stroke="#0b1822" stroke-width="2"/>
+    <circle r="17.5" fill="#0b1b25" stroke="#bfd3dc"/>
+    <circle r="11" fill="url(#metal)" stroke="#9abad0"/>
+    <path d="M-5 0H5" stroke="#15232c" stroke-width="3"/>
+  </g>
+</defs>
+<rect x="-320" y="-250" width="640" height="500" fill="#09141f"/>
+<rect x="-320" y="-250" width="640" height="500" fill="url(#grid)"/>
+<circle r="115.2" stroke="#194843" stroke-opacity=".36" stroke-width="158.4" fill="none"/>
+<path d="M-300 0H300M0 -226V226" stroke="#496274" stroke-width="1.2"/>
+<g fill="none" stroke="#558d87">
+  <circle r="194.4"/><circle r="36" stroke-dasharray="4 4"/>
+  <circle r="201" stroke-width="5" stroke-dasharray="1.5 11.13"/>
+</g>
+<g fill="#b0c9d1" font-size="15" font-family="monospace">
+  <text x="269" y="-11">+X</text><text x="12" y="-219">+Y</text>
+  <text x="-298" y="226">0.10 m</text><text x="202" y="225">L₂ 220 mm</text>
+  <text x="202" y="202">L₁ 320 mm</text>
+</g>
+<path d="M-291 196V205H-255V196" stroke="#9bb6c1" stroke-width="2" fill="none"/>
+<path id="other" stroke="#91b9c3" stroke-width="2.3" stroke-dasharray="6 6" fill="none"/>
+<g id="machine">
+  <rect x="-26" y="-26" width="52" height="52" rx="7" fill="#1d3341" stroke="#8aaab9"/>
+  <g id="baseArm">
+    <path d="M0 -18L115 -13V13L0 18Z" fill="url(#metal)" stroke="#b8c5cf"/>
+    <rect x="28" y="-7" width="59" height="14" rx="7" fill="#172838" stroke="#617e91"/>
+    <path d="M34 0H73" stroke="#72eecf" stroke-width="3"/>
+    <use href="#pivot"/>
+  </g>
+  <g id="forearm">
+    <path d="M0 -15L79 -9V9L0 15Z" fill="url(#accent)" stroke="#9af9e3"/>
+    <path d="M27 0H61" stroke="#12594d" stroke-width="4" stroke-dasharray="4 3"/>
+    <use href="#pivot" transform="scale(.86)"/>
+    <circle cx="79.2" r="9.5" fill="#10202a" stroke="#e6f1f3"/>
+  </g>
+</g>
+<g id="cursor" fill="none" stroke="#ffd08b" stroke-width="2">
+  <circle r="15"/><path d="M-23 0H-10 M10 0H23 M0 -23V-10 M0 10V23"/>
+  <circle r="3" fill="#ffd08b"/>
+</g>
+</svg>
+</div>
+<section>
+<small id="badge">SIMULATION</small>
+<h1 id="heading">Two-link arm</h1>
+<p id="hint"></p>
+<div id="controls"></div>
+<div class="choices"><button id="positive">+ θ₂</button><button id="negative">− θ₂</button></div>
+<div id="live" role="status">
+  <div id="angles" dir="ltr"><span>θ₁ <b id="q1"></b></span><span>θ₂ <b id="q2"></b></span></div>
+  <p id="state"></p>
+</div>
+<div class="choices"><button id="reach"></button><button id="outside"></button><button id="reset"></button></div>
+</section>
+<noscript>Enable JavaScript to change the target.</noscript>
+</main>
+</body>
+</html>
