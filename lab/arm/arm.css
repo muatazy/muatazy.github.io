@@ -1,0 +1,26 @@
+:root{color-scheme:dark;--mint:#7af5d4;--pale:#b4c8d5;--line:#344a56;color:#f1f6fa;background:#101b23;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+main{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:4%;max-width:1190px;margin:auto;padding:clamp(14px,2.5vw,32px)}
+svg{display:block;width:100%;border:1px solid var(--line);border-radius:12px;cursor:crosshair;touch-action:none}
+h1{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.04em;line-height:1.35;margin:5px 0 9px}
+small,output,#angles{font:13px/1.4 monospace;color:var(--mint)}
+small{letter-spacing:1px}
+p{margin:0 0 16px;font-size:14px;color:var(--pale);text-wrap:pretty}
+label,.choices,#angles{display:flex;align-items:center;gap:8px;justify-content:space-between}
+output{direction:ltr}
+input{accent-color:var(--mint);cursor:pointer;direction:ltr;width:100%;height:30px;margin:0 0 6px}
+button{flex:1;min-height:42px;font:inherit;font-size:14px;cursor:pointer;border-radius:8px;border:1px solid #465e69;padding:7px;background:#182a36;color:#eff8ff}
+button:hover{border-color:var(--mint)}
+button[aria-pressed=true]{background:var(--mint);border-color:transparent;color:#0a1a20}
+:focus-visible{outline:3px solid #ffd391;outline-offset:3px}
+#live{margin-block:14px;border-block:1px solid var(--line);padding-block:13px}
+#angles{color:var(--pale);font-size:17px;justify-content:space-around}
+#angles b{color:var(--mint)}
+#state{margin:7px 0 0;text-align:center;color:var(--mint)}
+#state.warn{color:#ffd391}
+:lang(ar){font-family:Tahoma,"Noto Sans Arabic",Arial,sans-serif;letter-spacing:normal}
+@media(max-width:750px){main{grid-template-columns:1fr;gap:18px}svg{max-width:455px;margin:auto}button{font-size:13px}}
+
+/* Keep mathematical labels in world-coordinate order in every locale. */
+svg text,#positive,#negative{direction:ltr;unicode-bidi:isolate}

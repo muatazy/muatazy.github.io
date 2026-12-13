@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091117">
+<title>Muataz Yahya · 机器人与人工智能工程</title>
+<meta name="description" content="哈尔滨工业大学（深圳）机器人与人工智能方向学生 Muataz Yahya 的作品集。体验二连杆机械臂、模拟零件检测和控制实验，查看可复现的代码。">
+<meta property="og:title" content="Muataz Yahya · 机器人与人工智能工程">
+<meta property="og:description" content="哈尔滨工业大学（深圳）机器人与人工智能方向学生 Muataz Yahya 的作品集。体验二连杆机械臂、模拟零件检测和控制实验，查看可复现的代码。">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://muatazy.github.io/zh.html">
+<link rel="canonical" href="https://muatazy.github.io/zh.html">
+<link rel="alternate" hreflang="en" href="https://muatazy.github.io/">
+<link rel="alternate" hreflang="zh-Hans" href="https://muatazy.github.io/zh.html">
+<link rel="alternate" hreflang="ar" href="https://muatazy.github.io/ar.html">
+<link rel="alternate" hreflang="x-default" href="https://muatazy.github.io/">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/embed.js"></script>
+</head>
+<body id="top">
+<a class="sr skip" href="#main">跳至正文</a>
+<header><div class="wrap bar">
+<a class="logo" href="#top" dir="ltr"><img src="assets/mark.svg" width="34" height="34" alt="">Muataz Yahya</a>
+<nav aria-label="主导航"><a href="#lab">实验室</a><a href="#projects">项目</a><a href="#about">关于我</a><a href="#contact">联系</a></nav>
+<nav aria-label="语言" class="langs" dir="ltr"><a lang="en" href="index.html">EN</a><a lang="zh-Hans" href="zh.html" aria-current="page">中文</a><a lang="ar" href="ar.html">عربي</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero">
+<div><div class="tag"><i></i><bdi>HITSZ</bdi> / 大二</div>
+<h1>Muataz<br>Yahya<span>.</span></h1>
+<h2>机器人与人工智能工程</h2><p>我在哈尔滨工业大学（深圳）学习，正在寻找机器人软件实习机会。这里展示我如何通过仿真学习运动建模、控制器测试和零件检测。</p>
+<div class="actions"><a class="button" href="#lab">进入实验室 <span aria-hidden="true">↓</span></a>
+<a class="button outline" download href="resume/Muataz-Yahya-zh.pdf">下载简历 <span aria-hidden="true">↓</span></a></div>
+</div>
+<figure><img width="640" height="540" fetchpriority="high" src="assets/rover.svg" alt="双轮机器人轴测图，包含独立驱动轮、传感器转台和底盘。"><figcaption><bdi>FIG 01</bdi> / 差速驱动 <span>概念图</span></figcaption></figure>
+</section>
+<section id="lab">
+<div class="tag">01 &nbsp; / &nbsp; 交互实验室</div>
+<div class="intro"><h2>交互仿真实验</h2><p>使用合成数据的 AI 辅助仿真。自动化测试已通过，待本人独立复现。尚未进行硬件验证。</p></div>
+<div class="experiments" role="group" aria-label="选择实验"><button type="button" data-select="arm" aria-pressed="true" aria-controls="panel-arm">机械臂</button><button type="button" data-select="vision" aria-pressed="false" aria-controls="panel-vision">视觉检测</button><button type="button" data-select="motion" aria-pressed="false" aria-controls="panel-motion">差速与控制</button></div>
+<div id="panel-arm" class="experiment">
+<iframe title="机械臂" src="lab/arm/index.html?lang=zh" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>连杆长 320 和 220 毫米。将目标设为 (320, 220) 毫米，观察直角解，再测试 540 毫米处的边界。</p>
+<div><a href="lab/arm/index.html?lang=zh">全屏页面 ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/arm">源码与测试 ↗</a></div></div>
+</div><div id="panel-vision" class="experiment" hidden>
+<iframe title="视觉检测" src="lab/vision/index.html?lang=zh" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>任务是识别实心件。模型正确分类了全部 400 张常规图像，但在 400 张压力测试图像中产生了 89 次误报。点击“重现误判”查看采样位置。</p>
+<div><a href="lab/vision/index.html?lang=zh">全屏页面 ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/vision">源码与测试 ↗</a><a href="lab/vision/index.html?lang=zh&amp;example=miss">重现误判 ↗</a></div></div>
+</div><div id="panel-motion" class="experiment" hidden>
+<iframe title="差速与控制" src="lab/index.html?lang=zh" loading="lazy" height="560"></iframe>
+<div class="evidence"><p>让两轮同速以直行。在 PID 中将比例增益设为 12、积分增益设为 0，比较微分增益为 0 和 5 时的响应。</p>
+<div><a href="lab/index.html?lang=zh">全屏页面 ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/drive">源码与测试 ↗</a><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/pid">PID 控制实验 ↗</a></div></div>
+</div>
+</section>
+<section id="projects">
+<div class="tag">02 &nbsp; / &nbsp; 软件实验</div>
+<div class="intro"><h2>工程实践</h2><a href="https://github.com/muatazy/hitsz-robotics-ai-labs/blob/92c4843cb93c5876f84b25032c3d67f92fd95785/docs/zh.md">学习指南 ↗</a></div>
+<div class="cards" id="project-grid"><article><div class="art" dir="ltr"><small>01</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M50 12v57h90 M85 54l46 -38 M85 54l32 38"/><circle cx="85" cy="54" r="3"/><path class="hi" d="M85 54l54 -16 M130 35l9 3 -6 7"/></svg></div>
+        <div class="body"><small dir="ltr">C++17  /  CMake</small><h3>机器人基础</h3><p>如何定位机器人坐标系中的点？将它转换到世界坐标系，再验证逆变换。</p><p class="result">13 项 CTest 测试覆盖坐标变换、运动与限幅控制，包括原地旋转和近等速行驶。</p>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/cpp">源码与测试 <span aria-hidden="true">↗</span><span class="sr"> 机器人基础</span></a></div></article><article><div class="art" dir="ltr"><small>02</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M10 84 C75 84 80 14 190 14 M10 54 C75 54 80 4 148 4"/><path class="hi" d="M10 69 C75 69 80 8 190 8"/><circle cx="86" cy="39" r="7"/></svg></div>
+        <div class="body"><small dir="ltr">JavaScript  /  2D</small><h3>差速驱动模拟器</h3><p>用两轮速度差预测转向，再用圆弧解析解核对终点。</p><p class="result">四秒转弯轨迹中，两个实现对 101 个模拟位置的计算偏差均低于 10⁻⁸ 米。</p>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/drive">源码与测试 <span aria-hidden="true">↗</span><span class="sr"> 差速驱动模拟器</span></a></div></article><article><div class="art" dir="ltr"><small>03</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M8 33H196 M8 74H196"/><path class="hi" d="M8 74 C30 74 31 9 56 9 S83 47 105 41 S126 26 150 32 S170 33 195 33"/></svg></div>
+        <div class="body"><small dir="ltr">JavaScript  /  PID</small><h3>PID 控制实验</h3><p>调节三个增益，观察模拟物体跟踪目标的速度与超调量。</p><p class="result">当比例增益为 12、积分增益为 0 时，微分增益从 0 增至 5，模拟超调量从 53.57% 降至 0.29%。</p>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/pid">源码与测试 <span aria-hidden="true">↗</span><span class="sr"> PID 控制实验</span></a></div></article><article><div class="art" dir="ltr"><small>04</small><svg viewBox="0 0 200 96" aria-hidden="true"><path d="M5 54 l12 -33 8 38 9 -12 9 23 13 -29 11 16 8 -20 12 34 9 -26 10 21 10 -52 8 24 7 -31 11 23 10 -20 12 31 10 -25 14 12 8 -18"/><path class="hi" d="M6 46 Q28 40 40 51 T78 52 T104 51 T135 23 T169 25 L196 21"/></svg></div>
+        <div class="body"><small dir="ltr">Python  /  Matplotlib</small><h3>传感器数据实验</h3><p>对带噪声的距离信号滤波，比较平滑前后的误差并测量阶跃处的延迟。</p><p class="result">五点平均将正弦信号的均方根误差从 0.0752 米降至 0.0432 米，阶跃响应延迟 0.10 秒。</p>
+        <a href="https://github.com/muatazy/hitsz-robotics-ai-labs/tree/92c4843cb93c5876f84b25032c3d67f92fd95785/sensors">源码与测试 <span aria-hidden="true">↗</span><span class="sr"> 传感器数据实验</span></a></div></article></div>
+</section>
+<section id="about">
+<div class="tag">03 &nbsp; / &nbsp; 教育与方向</div>
+<h2>关于我</h2>
+<div class="bio">
+<div><h3>工程教育</h3><p>大二 · 机器人与人工智能工程</p><a href="https://en.hitsz.edu.cn/">哈尔滨工业大学（深圳） ↗</a></div>
+<div id="skills"><h3>正在学习的技能</h3><p>我正在练习用 C++ 实现几何计算、用 Python 分析数据和拟合模型、用 JavaScript 展示运动并验证预测。</p></div>
+<div><h3>视觉检测</h3><p>AI 辅助练习利用模拟零件图像进行分类。在更复杂的条件下，模型误判了 89 个有通孔的零件。</p><a href="#lab" data-select="vision">进入实验室 ↗</a></div>
+<div><h3>研究兴趣</h3><p>传感器延迟如何影响反馈控制？我对嵌入式系统、运动规划及自主导航感兴趣。</p></div>
+<div><h3>学生工作与国际协作</h3><p>我在中学担任过班长和学生会主席，参与过活动组织和在华也门学生组织的工作，并与中国个人和企业有合作经历。</p><strong>阿拉伯语、英语 · 正在学习中文</strong></div>
+</div>
+</section>
+<section id="contact">
+<div class="tag">04 &nbsp; / &nbsp; 联系</div>
+<h2>一起聊聊机器人。</h2><p>我正在寻找机器人软件或嵌入式系统实习机会，也希望参与计算机视觉与控制方向的科研项目。</p>
+<a class="email" dir="ltr" href="mailto:muataz7705@gmail.com">muataz7705@gmail.com</a>
+<div class="actions"><a class="button" href="mailto:muataz7705@gmail.com">发邮件 ↗</a><a class="button outline" href="https://github.com/muatazy">GitHub ↗</a><a class="button outline" href="https://github.com/muatazy/muatazy.github.io/issues">公开技术交流 ↗</a></div>
+<p class="fine">GitHub 议题公开可见，请勿填写个人隐私信息。</p>
+</section>
+</main>
+<footer class="wrap"><bdi>© 2026 Muataz Yahya</bdi><a href="https://github.com/muatazy/muatazy.github.io">源码与测试 ↗</a><a href="#top">返回顶部 ↑</a></footer>
+</body>
+</html>
