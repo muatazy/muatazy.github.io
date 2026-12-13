@@ -88,3 +88,8 @@ html[dir=rtl] :is(h2,h3),:lang(zh) :is(h2,h3){line-height:1.55}
 .experiment:not([hidden]){animation:enter .3s ease-out}
 @media(max-width:900px){.evidence{align-items:start;flex-direction:column;gap:12px}.evidence div{justify-content:flex-start}}
 @media(max-width:590px){.experiments button{padding:7px 9px;font-size:13px;flex:1}.experiments{gap:5px}.evidence p{font-size:14px}}
+
+.email{display:inline-block;margin-top:16px;font-weight:600;overflow-wrap:anywhere;max-width:100%}
+#contact .actions{margin-top:16px}
+.choices button,.experiments button{touch-action:manipulation}
+@media(max-width:400px){.langs a{min-height:42px}.hero{padding-top:32px}.hero p{font-size:15px}}

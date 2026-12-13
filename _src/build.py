@@ -9,8 +9,11 @@ import rover  # redraw the chassis
 root=Path(__file__).resolve().parents[1]
 src=root/'_src'
 base='https://muatazy.github.io/'
-repo='https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/'
-guides='https://github.com/muatazy/hitsz-robotics-ai-labs/blob/44916f64e63f3840e2dcf6ef7e10c58031153566/docs/'
+revision='92c4843cb93c5876f84b25032c3d67f92fd95785'
+labs='https://github.com/muatazy/hitsz-robotics-ai-labs'
+repo=f'{labs}/tree/{revision}/'
+guides=f'{labs}/blob/{revision}/docs/'
+email='muataz7705@gmail.com'
 pages=['index.html','zh.html','ar.html']
 langs=['en','zh-Hans','ar']
 def make(lang,pos):
@@ -36,6 +39,8 @@ def make(lang,pos):
         url=f'lab/{folder}index.html?lang={short}'
         s['tabs']+=f'<button type="button" data-select="{key}" aria-pressed="{str(current).lower()}" aria-controls="panel-{key}">{s[key]}</button>'
         more=f'<a href="{repo}pid">{s["pid"]} ↗</a>' if key=='motion' else ''
+        if key == 'vision':
+            more=f'<a href="{url}&amp;example=miss">{s["replay"]} ↗</a>'
         hidden='' if current else ' hidden'
         s['panels']+=f'''<div id="panel-{key}" class="experiment"{hidden}>
 <iframe title="{s[key]}" src="{url}" loading="lazy" height="560"></iframe>
@@ -43,16 +48,19 @@ def make(lang,pos):
 <div><a href="{url}">{s['direct']} ↗</a><a href="{repo}{source}">{s['code']} ↗</a>{more}</div></div>
 </div>'''
     s.update(lang=lang,dir='rtl' if pos==2 else 'ltr',url=base+('' if not pos else pages[pos]),
-        short=short,cards=cards,site=base,
+        short=short,cards=cards,site=base,source=repo.rstrip('/'),email=email,
+        visionLink=base+'lab/vision/index.html?lang='+short+'&amp;example=miss',
+        armLink=base+'lab/arm/index.html?lang='+short,
         name=s['name'].replace('|','<br>'),
         switch=''.join(f'<a lang="{l}" href="{p}"'+(' aria-current="page"' if i==pos else '')+f'>{n}</a>' for i,(l,p,n) in enumerate(zip(langs,pages,['EN','中文','عربي']))))
-    (root/pages[pos]).write_text(Template((src/'template.html').read_text()).substitute(s))
+    (root/pages[pos]).write_text(Template((src/'template.html').read_text(encoding='utf-8')).substitute(s), encoding='utf-8', newline='\n')
     if '--pdf' in sys.argv:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.getenv("CHROME"))
             page=browser.new_page()
-            page.set_content(Template((src/'cv.html').read_text()).substitute(s))
+            page.set_content(Template((src/'cv.html').read_text(encoding='utf-8')).substitute(s))
+            page.evaluate('document.fonts.ready')
             page.pdf(path=str(root/'resume'/('Muataz-Yahya-'+s['short']+'.pdf')),format='A4',print_background=True,tagged=True)
             browser.close()
 for i,lang in enumerate(langs):

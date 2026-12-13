@@ -37,6 +37,7 @@ const copy = {
 const code = new URLSearchParams(location.search).get('lang');
 const locale = ['zh','ar'].includes(code) ? code : 'en';
 const lang = copy[locale];
+document.title = lang.heading + ' · Muataz Yahya';
 document.documentElement.lang = locale;
 document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
 const el = id => document.getElementById(id);
@@ -105,7 +106,8 @@ el('reset').onclick = () => {
 };
 el('overlay').onchange = e => { el('regions').style.display = e.target.checked ? '' : 'none'; };
 sliders.forEach((_,i)=>{el('p'+i).oninput = e => {frame.args[i]=e.target.valueAsNumber; render();};});
-load(defaultFrame);
+const replay = new URLSearchParams(location.search).get('example') === 'miss';
+load(replay && examples.length ? examples[0] : defaultFrame);
 if (parent !== window && 'ResizeObserver' in window) {
   new ResizeObserver(()=>parent.postMessage({labHeight:Math.ceil(document.body.getBoundingClientRect().height)},'*'))
     .observe(document.body);

@@ -26,6 +26,7 @@ const translations = {
 const selected = new URLSearchParams(location.search).get('lang');
 const locale = ['ar','zh'].includes(selected) ? selected : 'en';
 const words=translations[locale];
+document.title = words.heading + ' · Muataz Yahya';
 document.documentElement.lang=locale;
 document.documentElement.dir=locale==='ar'?'rtl':'ltr';
 const el = id=>document.getElementById(id);

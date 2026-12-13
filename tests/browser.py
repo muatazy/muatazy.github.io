@@ -26,6 +26,7 @@ def panel(tab, key, lang):
     frame = node.element_handle().content_frame()
     frame.wait_for_selector('button')
     frame.wait_for_function('document.documentElement.lang === "'+lang+'"')
+    assert frame.locator("h1").inner_text() in frame.title()
     return frame
 
 
@@ -35,6 +36,8 @@ def fits(frame):
 
 
 def exercise(tab, lang, width):
+    assert tab.locator('.langs').get_attribute('aria-label') == {
+        'en':'Language', 'ar':'اللغة', 'zh':'语言'}[lang]
     robot = panel(tab,'arm',lang)
     robot.locator('#negative').click()
     assert '-' in robot.locator('#q2').inner_text()
@@ -85,6 +88,30 @@ def exercise(tab, lang, width):
             assert '3.23 %' in before
         if width == 390:
             audit(frame)
+    # Each mode retains its values. Resetting one leaves the other intact.
+    frame.locator('#i0').press('ArrowRight')
+    frame.locator('#drive').click()
+    frame.locator('#i0').press('ArrowRight')
+    assert frame.locator('#i0').input_value() == '0.35'
+    frame.locator('#pid').click()
+    assert frame.locator('#i0').input_value() == '12.5'
+    tab.wait_for_function('''() => {
+        const url = new URL(document.querySelector('#panel-motion .evidence a').href);
+        return url.searchParams.get('mode')==='pid' && url.searchParams.get('values')==='12.5,1,5';
+    }''')
+    if width == 390:
+        full = tab.context.browser.new_page(viewport=tab.viewport_size)
+        full.goto(tab.locator('#panel-motion .evidence a').first.evaluate('link=>link.href'))
+        assert full.locator('#pid').get_attribute('aria-pressed') == 'true'
+        assert full.locator('#i0').input_value() == '12.5'
+        assert full.locator('html').get_attribute('lang') == lang
+        full.goto(tab.locator('#panel-vision .evidence a').last.evaluate('link=>link.href'))
+        assert full.locator('#sample').inner_text() == '#140001'
+        assert 'wrong' in full.locator('#answer').get_attribute('class')
+        full.close()
+    frame.locator('#reset').click()
+    frame.locator('#drive').click()
+    assert frame.locator('#i0').input_value() == '0.35'
     assert panel(tab,'arm',lang).locator('#v0').inner_text() == '361 mm'
 
 
@@ -106,7 +133,8 @@ if __name__ == '__main__':
                 with tab.expect_download() as download:
                     tab.locator('[download]').click()
                 assert download.value.suggested_filename == 'Muataz-Yahya-'+lang+'.pdf'
-                assert download.value.path().read_bytes().startswith(b'%PDF')
+                data = download.value.path().read_bytes()
+                assert data.startswith(b'%PDF') and data == (ROOT/'resume'/download.value.suggested_filename).read_bytes()
                 print(page,width,'ok',flush=True)
                 tab.close()
         assert not errors, errors

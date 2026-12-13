@@ -7,18 +7,18 @@ work	Projects	项目	المشاريع
 lab	Lab	实验室	المختبر
 about	About	关于我	نبذة عني
 contact	Contact	联系	تواصل
-lang	Language	语言	اللغة
+languageLabel	Language	语言	اللغة
 uni	Harbin Institute of Technology, Shenzhen	哈尔滨工业大学（深圳）	معهد هاربين للتكنولوجيا، شنتشن
 year	Second year	大二	السنة الثانية
-intro	I study robotics and AI at Harbin Institute of Technology, Shenzhen. I’m exploring how robots estimate position, inspect parts and reach a target.	我在哈尔滨工业大学（深圳）学习机器人与人工智能工程。我正在探索机器人如何估计位置、检测零件并到达目标。	أدرس هندسة الروبوتات والذكاء الاصطناعي في معهد هاربين للتكنولوجيا بشنتشن. أستكشف كيف يقدّر الروبوت موقعه ويفحص القطع ويصل إلى هدفه.
+intro	I study at Harbin Institute of Technology, Shenzhen, and I’m looking for a robotics software internship. Explore how I’m learning to model motion, test a controller and inspect simulated parts.	我在哈尔滨工业大学（深圳）学习，正在寻找机器人软件实习机会。这里展示我如何通过仿真学习运动建模、控制器测试和零件检测。	أدرس في معهد هاربين للتكنولوجيا بشنتشن وأبحث عن تدريب في برمجيات الروبوتات. هنا أعرض كيف أتعلّم نمذجة الحركة واختبار المتحكّم وفحص القطع بالمحاكاة.
 try	Open the lab	进入实验室	جرّب المختبر
 resume	Download CV	下载简历	تحميل السيرة
 fig	Differential drive	差速驱动	قيادة تفاضلية
 concept	Concept drawing	概念图	رسم تصوّري
 alt	Axonometric drawing of a two-wheel robot with independent drive wheels, a sensor turret and a chassis.	双轮机器人轴测图，包含独立驱动轮、传感器转台和底盘。	رسم هندسي لروبوت بعجلتين مستقلتين ومنصة حسّاسات وهيكل.
 scope	Software experiments	软件实验	تجارب برمجية
-selected	Engineering foundations	工程基础	أساسيات هندسية
-note	AI-assisted simulations pending my review. No hardware or real camera data.	由 AI 辅助开发的仿真，待本人复核。未使用真实硬件或相机数据。	محاكاة بمساعدة الذكاء الاصطناعي تنتظر مراجعتي. لم تُستخدم أجهزة حقيقية أو صور كاميرا.
+selected	Engineering studies	工程实践	تجارب هندسية
+note	AI-assisted simulations using synthetic data. Automated checks passed. Personal replication and hardware validation are pending.	使用合成数据的 AI 辅助仿真。自动化测试已通过，待本人独立复现。尚未进行硬件验证。	محاكاة بمساعدة الذكاء الاصطناعي وبيانات اصطناعية. اجتازت الاختبارات الآلية، ولم أُعِد تنفيذها بعد بنفسي أو أختبرها على أجهزة حقيقية.
 code	Source & tests	源码与测试	الكود والاختبارات
 cpp	Robotics fundamentals	机器人基础	أساسيات الروبوتات
 cppText	Where is a point measured in the robot’s frame? Transform it into world coordinates, then test the inverse.	如何定位机器人坐标系中的点？将它转换到世界坐标系，再验证逆变换。	أين تقع نقطة رصدها الروبوت؟ حوّلها من إحداثيات الروبوت إلى إحداثيات العالم ثم اختبر التحويل العكسي.
@@ -43,7 +43,7 @@ lead	Leadership & international coordination	学生工作与国际协作	الق�
 leadText	I served as a class representative and student council president in secondary school. I’ve helped organize events, participated in the Yemeni student union in China and worked with Chinese individuals and companies.	我在中学担任过班长和学生会主席，参与过活动组织和在华也门学生组织的工作，并与中国个人和企业有合作经历。	كنت رئيسًا للفصل ورئيسًا للمجلس الطلابي في الثانوية. شاركت في تنظيم فعاليات وفي اتحاد طلاب اليمن في الصين، وعملت مع أفراد وشركات صينية.
 languages	Arabic and English · Learning Chinese	阿拉伯语、英语 · 正在学习中文	العربية والإنجليزية · أتعلّم الصينية
 hello	Let’s talk robotics.	一起聊聊机器人。	خلّينا نتكلم عن الروبوتات.
-jobs	I’m looking for internships in robotics, AI and embedded engineering, research assistant opportunities and international collaborations.	我希望寻找机器人、人工智能与嵌入式工程实习、科研助理岗位和国际合作机会。	أبحث عن فرص تدريب في الروبوتات والذكاء الاصطناعي والأنظمة المضمّنة، وعن فرص للمساعدة البحثية والتعاون الدولي.
+jobs	I’m looking for a robotics software or embedded systems internship. I also welcome research opportunities in computer vision and control.	我正在寻找机器人软件或嵌入式系统实习机会，也希望参与计算机视觉与控制方向的科研项目。	أبحث عن تدريب في برمجيات الروبوتات أو الأنظمة المضمّنة، وأرحّب بفرص بحثية في الرؤية الحاسوبية والتحكم.
 feedback	Public technical questions	公开技术交流	نقاش تقني عام
 privacy	GitHub issues are public. Please keep personal details out of them.	GitHub 议题公开可见，请勿填写个人隐私信息。	النقاشات على غيت هب عامة، فتجنّب إرسال البيانات الشخصية فيها.
 back	Back to top	返回顶部	العودة للأعلى
@@ -57,6 +57,10 @@ armSummary	The links are 320 and 220 mm long. Set the target to (320, 220) mm an
 motion	Drive & PID	差速与控制	الحركة والتحكم
 motionSummary	Match the wheel speeds for a straight path. In PID, set Ki to 0 and compare Kd values of 0 and 5 with Kp at 12.	让两轮同速以直行。在 PID 中将比例增益设为 12、积分增益设为 0，比较微分增益为 0 和 5 时的响应。	وحّد سرعتي العجلتين للحركة المستقيمة. في تجربة التحكم ثبّت المعامل التناسبي على ١٢ والتكاملي على صفر، وقارن التفاضلي عند صفر ثم ٥.
 armResult	Two inverse solutions tested across 3,721 targets, including unreachable points and singular configurations.	对 3,721 个目标点测试两种逆解，覆盖不可达目标和奇异位形。	اختبار فرعي الحل العكسي على ٣٧٢١ هدفًا، بما فيها النقاط غير المتاحة والأوضاع الحرجة.
-visionResult	Logistic regression on synthetic crops scored 400/400 in standard conditions and 311/400 in a stress test.	逻辑回归在合成图像上正确分类了 400/400 张常规图像和 311/400 张压力测试图像。	صنّف الانحدار اللوجستي ٤٠٠ من ٤٠٠ صورة اصطناعية عادية و٣١١ من ٤٠٠ صورة صعبة بصورة صحيحة.
+visionResult	Logistic regression correctly classified 400/400 standard images and 311/400 stress images. All 89 errors were through-holes mistaken for solid blanks.	逻辑回归正确分类了 400/400 张常规图像和 311/400 张压力测试图像。89 次错误均为将有通孔的零件误判为实心件。	أصاب الانحدار اللوجستي في ٤٠٠ من ٤٠٠ صورة عادية و٣١١ من ٤٠٠ صورة صعبة. في الأخطاء الـ٨٩ صنّف قطعًا مثقوبة كمصمتة.
 switchLab	Select experiment	选择实验	اختر التجربة
 learn	Learning guide	学习指南	دليل التعلّم
+city	Shenzhen, China	中国深圳	شنتشن، الصين
+emailLabel	Email me	发邮件	راسلني بالبريد
+replay	Replay the error	重现误判	جرّب حالة الخطأ
+cvProjects	Simulation projects	仿真项目	مشاريع المحاكاة

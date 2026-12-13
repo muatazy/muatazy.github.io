@@ -8,6 +8,7 @@
 <meta name="description" content="$desc">
 <meta property="og:title" content="Muataz Yahya · $role">
 <meta property="og:description" content="$desc">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:url" content="$url">
 <link rel="canonical" href="$url">
@@ -17,18 +18,18 @@
 <link rel="alternate" hreflang="x-default" href="$site">
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="assets/style.css">
-<script src="assets/embed.js"></script>
+<script defer src="assets/embed.js"></script>
 </head>
 <body id="top">
 <a class="sr skip" href="#main">$skip</a>
 <header><div class="wrap bar">
 <a class="logo" href="#top" dir="ltr"><img src="assets/mark.svg" width="34" height="34" alt="">Muataz Yahya</a>
 <nav aria-label="$nav"><a href="#lab">$lab</a><a href="#projects">$work</a><a href="#about">$about</a><a href="#contact">$contact</a></nav>
-<nav aria-label="$lang" class="langs" dir="ltr">$switch</nav>
+<nav aria-label="$languageLabel" class="langs" dir="ltr">$switch</nav>
 </div></header>
 <main id="main" class="wrap">
 <section class="hero">
-<div><div class="tag"><i></i>HITSZ &nbsp; / &nbsp; $year</div>
+<div><div class="tag"><i></i><bdi>HITSZ</bdi> / $year</div>
 <h1>$name<span>.</span></h1>
 <h2>$role</h2><p>$intro</p>
 <div class="actions"><a class="button" href="#lab">$try <span aria-hidden="true">↓</span></a>
@@ -61,7 +62,8 @@ $panels
 <section id="contact">
 <div class="tag">04 &nbsp; / &nbsp; $contact</div>
 <h2>$hello</h2><p>$jobs</p>
-<div class="actions"><a class="button" href="https://github.com/muatazy">GitHub ↗</a><a class="button outline" href="https://github.com/muatazy/muatazy.github.io/issues">$feedback ↗</a></div>
+<a class="email" dir="ltr" href="mailto:$email">$email</a>
+<div class="actions"><a class="button" href="mailto:$email">$emailLabel ↗</a><a class="button outline" href="https://github.com/muatazy">GitHub ↗</a><a class="button outline" href="https://github.com/muatazy/muatazy.github.io/issues">$feedback ↗</a></div>
 <p class="fine">$privacy</p>
 </section>
 </main>

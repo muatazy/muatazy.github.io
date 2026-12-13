@@ -33,6 +33,17 @@ const config = {
   drive: [[-1,1,.05,.3,'m/s'],[-1,1,.05,.6,'m/s'],[.2,1,.05,.4,'m'],[1,10,.5,4,'s']],
   pid: [[0,40,.5,12,'Kp'],[0,15,.25,1,'Ki'],[0,12,.25,5,'Kd']]
 };
+// Keep separate slider values in memory. Full view can restore only finite,
+// in-range values on a valid slider step from the shared URL.
+const saved = {};
+const initial = params.get('mode') === 'pid' ? 'pid' : 'drive';
+const requested = params.get('values')?.split(',').map(Number);
+if (requested?.length === config[initial].length &&
+    requested.every((v, i) => {
+      const [min, max, step] = config[initial][i];
+      const ticks = (v - min) / step;
+      return Number.isFinite(v) && v >= min && v <= max && Math.abs(ticks - Math.round(ticks)) < 1e-8;
+    })) saved[initial] = requested;
 let mode, animation;
 const fixed = (val, digits = 2) => Math.abs(val) < .5 * 10 ** -digits ? (0).toFixed(digits) : val.toFixed(digits);
 
@@ -44,6 +55,7 @@ function show(next) {
     button.textContent = labels.tabs[i];
     button.setAttribute('aria-pressed', String(mode === key));
   }
+  document.title = heading + ' · Muataz Yahya';
   select('h1').textContent = heading;
   select('#hint').textContent = hint;
   svg.setAttribute('aria-label', description);
@@ -51,6 +63,7 @@ function show(next) {
     '<label for="i'+i+'">'+names[i]+'<output id="o'+i+'" for="i'+i+'"></output></label>'+
     '<input type="range" id="i'+i+'" min="'+lo+'" max="'+hi+'" step="'+step+'" value="'+value+'">'
   ).join('');
+  saved[mode]?.forEach((v, i) => { select('#i'+i).value = v; });
   update();
 }
 
@@ -63,6 +76,10 @@ function update(replay = false) {
     select('#i'+i).setAttribute('aria-valuetext', caption);
     return val;
   });
+  saved[mode] = values;
+  if (window.parent !== window && !replay) {
+    window.parent.postMessage({motionMode:mode, values}, location.protocol === 'file:' ? '*' : location.origin);
+  }
   const data = window.models[mode](...values);
   const drive = mode === 'drive';
   const end = data.points.at(-1);
@@ -96,10 +113,15 @@ function update(replay = false) {
   svg.innerHTML = grid + '<circle cx="'+X(0)+'" cy="'+Y(0)+'" r="5" fill="#ffce85"/>'+
     '<polyline stroke="#7af5d4" stroke-width="3" fill="none"/><g fill="#7af5d4">'+
     (drive ? '<path stroke="#07141b" d="M15 0L-9 -9L-5 0L-9 9Z"/>' : '<circle r="5"/>')+'</g>';
+  const trace = svg.querySelector('polyline');
+  const marker = svg.querySelector('g');
+  let drawn = -1;
   function draw(i) {
-    svg.querySelector('polyline').setAttribute('points',path.slice(0,i+1).join(' '));
+    if (i === drawn) return;
+    drawn = i;
+    trace.setAttribute('points',path.slice(0,i+1).join(' '));
     const turn = drive ? -data.points[i].yaw * 180/Math.PI : 0;
-    svg.querySelector('g').setAttribute('transform','translate('+X(xs[i])+' '+Y(ys[i])+') rotate('+turn+')');
+    marker.setAttribute('transform','translate('+X(xs[i])+' '+Y(ys[i])+') rotate('+turn+')');
   }
   if (!replay) return draw(path.length-1);
   const start = performance.now();
@@ -115,9 +137,9 @@ for (const id of ['play','reset','badge']) select('#'+id).textContent = labels[i
 select('#drive').onclick = () => show('drive');
 select('#pid').onclick = () => show('pid');
 select('#play').onclick = () => update(true);
-select('#reset').onclick = () => show(mode);
+select('#reset').onclick = () => { delete saved[mode]; show(mode); };
 select('#controls').oninput = () => update();
-show(params.get('mode') === 'pid' ? 'pid' : 'drive');
+show(initial);
 
 // Fit the embedded workbench without a second vertical scrollbar.
 if (window.parent !== window && 'ResizeObserver' in window) {
